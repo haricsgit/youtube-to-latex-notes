@@ -42,12 +42,6 @@ Copy or symlink this folder to the place where your agent loads skills from (che
 
 The agent follows `SKILL.md`: it runs the scripts, reads their output, and saves the notes in the directory you ask for.
 
-### Running the scripts on their own
-
-```bash
-python scripts/transcript.py --help
-python scripts/extract_frames.py --help
-```
 
 ## Contributing
 
