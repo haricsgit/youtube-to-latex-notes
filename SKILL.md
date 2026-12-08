@@ -1,7 +1,7 @@
 ---
 name: youtube-to-latex-notes
 description: Getting structured LaTeX notes from YouTube lectures using video frames and transcripts.
-license: Apache-2.0
+license: MIT 
 metadata:
   author: "@haricsgit (GitHub)"
   version: "1.0"
